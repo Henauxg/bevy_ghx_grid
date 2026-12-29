@@ -10,6 +10,9 @@ Uses and exports [`ghx_grid`](https://github.com/Henauxg/ghx_grid), as well as a
 
 </div>
 
+> [!IMPORTANT]
+> This repo is archived. Since version 0.11, `bevy_ghx_grid` is developed in the [`ghx_grid` repo](https://github.com/Henauxg/ghx_grid). This repo has the versions up to 0.10.
+
 ## Grid debug plugin
 
 `GridDebugPlugin` provides debug utilities for the grid-types within `ghx_grid`:
